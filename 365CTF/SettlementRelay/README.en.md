@@ -17,11 +17,26 @@ All four captured records have the same key identifier, nonce, and starting coun
 
 ## `./vuln`
 
-CTR mode combines each message with a keystream. The relay reused the same key, nonce, and starting counter for every record in the cycle, repeating the keystream across all four messages. The reference heartbeat matched the first captured record (`10421`), so the capture demonstrates how nonce reuse exposes other records when one message's plaintext is known.
+Counter mode (CTR) uses a block cipher to produce a keystream. It encrypts the plaintext `P` by XORing it with the keystream `K` to produce the ciphertext `C` (`C = P ⊕ K`). The key, nonce, and starting counter determine the keystream.
+
+The relay used the same key, nonce (`c5adaff4723689ea`), and starting counter (`1`) for every packet in the cycle. As a result, all four messages used the same keystream. This is a nonce-reuse vulnerability. It breaks confidentiality when the plaintext for one of the messages is already known.
+
+## `./impact`
+
+The reference file `heartbeat.json` contains the plaintext of the first captured packet (`seq: 10421`). The challenge illustrates the impact of reusing the keystream across channels. The capture exposed the heartbeat, the settlement batch details, the reconciliation status, and the final receipt.
 
 ## `./flag`
 
-The final `receipt` record (`10424`) contained the flag in its `audit_token` field.
+The recovered records from the challenge capture are shown below.
+
+```text
+[10421] heartbeat: {"type":"heartbeat","node":"CLR-EDGE-02","cycle":"RC-1042","status":"ready","queue_depth":0,"capabilities":["settlement","reconciliation","receipt"],"software":"settlement-relay/1.4.2"}
+[10422] settlement: {"type":"settlement","cycle":"RC-1042","batch":"B-17041","debtor":"BANK-ALFA","creditor":"PAY-FLOW","currency":"RUB","net_amount":"1734200.00","status":"accepted"}
+[10423] reconciliation: {"type":"reconciliation","cycle":"RC-1042","batch":"B-17041","documents":18,"balance":"0.00","status":"matched"}
+[10424] receipt: {"type":"cycle_receipt","cycle":"RC-1042","batch":"B-17041","status":"approved","audit_token":"CTF365{r3us3d_ctr_n0nc3}"}
+```
+
+The final `receipt` record (`seq: 10424`) contained the flag in the `audit_token` field.
 
 ```text
 CTF365{r3us3d_ctr_n0nc3}
