@@ -22,6 +22,20 @@
 
 <br/>
 
+## 365CTF
+
+Finished in **40th place**.
+
+| challenge | category | writeup |
+| --- | --- | --- |
+| Izi Forza | Forensics | [RU](./365CTF/IziForza/README.ru.md) |
+| Forza Medium | Forensics | [RU](./365CTF/ForzaMedium/README.ru.md) |
+| Forza Hard | Forensics | [RU](./365CTF/ForzaHard/README.ru.md) · [EN](./365CTF/ForzaHard/README.en.md) |
+| The Missing Branch | OSINT | [RU](./365CTF/TheMissingBranch/README.ru.md) |
+| Settlement Relay | Cryptography | [RU](./365CTF/SettlementRelay/README.ru.md) |
+
+<br/>
+
 ## `./note`
 
 TryHackMe flags are marked as captured in the writeups.
