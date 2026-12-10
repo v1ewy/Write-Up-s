@@ -16,7 +16,7 @@
 | [RootMe](https://tryhackme.com/room/rrootme)                     | `Easy`     | web enum · file upload · privesc                           | [RU](./RootMe/README.ru.md) · [EN](./RootMe/README.en.md)                     |
 | [Basic Pentesting](https://tryhackme.com/room/basicpentestingjt) | `Easy`     | smb enum · bruteforce · ssh key cracking                   | [RU](./BasicPentesting/README.ru.md) · [EN](./BasicPentesting/README.en.md)   |
 | [Bounty Hacker](https://tryhackme.com/room/cowboyhacker)         | `Easy`     | ftp anon login · credential bruteforce · GTFOBins privesc  | [RU](./BountyHacker/README.ru.md) · [EN](./BountyHacker/README.en.md)         |
-| [OhSINT](https://tryhackme.com/room/ohsint)                      | `Easy`     | OSINT · EXIF metadata · geolocation                        | [RU](./OhSINT/README.ru.md)                                                   |
+| [OhSINT](https://tryhackme.com/room/ohsint)                      | `Easy`     | OSINT · EXIF metadata · geolocation                        | [RU](./OhSINT/README.ru.md) · [EN](./OhSINT/README.en.md)                     |
 | [Mr Robot CTF](https://tryhackme.com/room/mrrobot)               | `Medium`   | wordpress · reverse shell · hash cracking · nmap privesc   | [RU](./MrRobotCTF/README.ru.md) · [EN](./MrRobotCTF/README.en.md)             |
 | [Corporate Leak](https://duckerz.ru/categories/Forensics/211) | `Easy`     | network forensics · malware analysis · reverse engineering | [RU](./Corporate%20Leak/README.ru.md) · [EN](./Corporate%20Leak/README.en.md) |
 
@@ -28,11 +28,11 @@ Finished in **40th place**.
 
 | challenge | category | writeup |
 | --- | --- | --- |
-| Izi Forza | Forensics | [RU](./365CTF/IziForza/README.ru.md) |
-| Forza Medium | Forensics | [RU](./365CTF/ForzaMedium/README.ru.md) |
+| Izi Forza | Forensics | [RU](./365CTF/IziForza/README.ru.md) · [EN](./365CTF/IziForza/README.en.md) |
+| Forza Medium | Forensics | [RU](./365CTF/ForzaMedium/README.ru.md) · [EN](./365CTF/ForzaMedium/README.en.md) |
 | Forza Hard | Forensics | [RU](./365CTF/ForzaHard/README.ru.md) · [EN](./365CTF/ForzaHard/README.en.md) |
-| The Missing Branch | OSINT | [RU](./365CTF/TheMissingBranch/README.ru.md) |
-| Settlement Relay | Cryptography | [RU](./365CTF/SettlementRelay/README.ru.md) |
+| The Missing Branch | OSINT | [RU](./365CTF/TheMissingBranch/README.ru.md) · [EN](./365CTF/TheMissingBranch/README.en.md) |
+| Settlement Relay | Cryptography | [RU](./365CTF/SettlementRelay/README.ru.md) · [EN](./365CTF/SettlementRelay/README.en.md) |
 
 <br/>
 
