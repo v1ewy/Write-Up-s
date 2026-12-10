@@ -18,7 +18,7 @@
 | [Bounty Hacker](https://tryhackme.com/room/cowboyhacker)         | `Easy`     | ftp anon login · credential bruteforce · GTFOBins privesc  | [RU](./BountyHacker/README.ru.md) · [EN](./BountyHacker/README.en.md)         |
 | [OhSINT](https://tryhackme.com/room/ohsint)                      | `Easy`     | OSINT · EXIF metadata · geolocation                        | [RU](./OhSINT/README.ru.md)                                                   |
 | [Mr Robot CTF](https://tryhackme.com/room/mrrobot)               | `Medium`   | wordpress · reverse shell · hash cracking · nmap privesc   | [RU](./MrRobotCTF/README.ru.md) · [EN](./MrRobotCTF/README.en.md)             |
-| [Corporate Leak (DUCKERZ)](https://duckerz.ru/categories/Forensics/211) | `Hard`     | network forensics · malware analysis · reverse engineering | [RU](./Corporate%20Leak/README.ru.md) · [EN](./Corporate%20Leak/README.en.md) |
+| [Corporate Leak](https://duckerz.ru/categories/Forensics/211) | `Hard`     | network forensics · malware analysis · reverse engineering | [RU](./Corporate%20Leak/README.ru.md) · [EN](./Corporate%20Leak/README.en.md) |
 
 <br/>
 
