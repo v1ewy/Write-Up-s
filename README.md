@@ -36,6 +36,16 @@ Finished in **40th place**.
 
 <br/>
 
+## SolarCTF
+
+| challenge | category | writeup |
+| --- | --- | --- |
+| РакушкаBreach | Forensics | [RU](./SolarCTF/RakushkaBreach/README.ru.md) · [EN](./SolarCTF/RakushkaBreach/README.en.md) |
+| PBX Саботаж | Forensics | [RU](./SolarCTF/PBXSabotage/README.ru.md) · [EN](./SolarCTF/PBXSabotage/README.en.md) |
+| Пустота | Forensics | [RU](./SolarCTF/Void/README.ru.md) · [EN](./SolarCTF/Void/README.en.md) |
+
+<br/>
+
 ## `./note`
 
 TryHackMe flags are marked as captured in the writeups.
