@@ -19,7 +19,7 @@
 | [OhSINT](https://tryhackme.com/room/ohsint)                      | `Easy`     | OSINT · EXIF metadata · geolocation                        | [RU](./OhSINT/README.ru.md) · [EN](./OhSINT/README.en.md)                     |
 | [Mr Robot CTF](https://tryhackme.com/room/mrrobot)               | `Medium`   | wordpress · reverse shell · hash cracking · nmap privesc   | [RU](./MrRobotCTF/README.ru.md) · [EN](./MrRobotCTF/README.en.md)             |
 | [Corporate Leak](https://duckerz.ru/categories/Forensics/211) | `Easy`     | network forensics · malware analysis · reverse engineering | [RU](./Corporate%20Leak/README.ru.md) · [EN](./Corporate%20Leak/README.en.md) |
-| [Self-Sabotage](https://duckerz.ru/categories/Forensics/131) | — | memory forensics · KeePass · Firefox artifacts | [RU](./Self-Sabotage/README.public.ru.md) · [EN](./Self-Sabotage/README.public.en.md) |
+| [Self-Sabotage](https://duckerz.ru/categories/Forensics/131) | `Medium` | memory forensics · KeePass · Firefox artifacts | [RU](./Self-Sabotage/README.ru.md) · [EN](./Self-Sabotage/README.en.md) |
 
 <br/>
 
