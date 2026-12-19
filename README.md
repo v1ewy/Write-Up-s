@@ -47,6 +47,15 @@ Finished in **40th place**.
 
 <br/>
 
+## Лига ЦТФ
+
+| challenge | category | writeup |
+| --- | --- | --- |
+| AfterImage 1 | Forensics | [RU](./LigaCTF/AfterImage/1/README.ru.md) · [EN](./LigaCTF/AfterImage/1/README.en.md) |
+| AfterImage 2 | Forensics | [RU](./LigaCTF/AfterImage/2/README.ru.md) · [EN](./LigaCTF/AfterImage/2/README.en.md) |
+
+<br/>
+
 ## `./note`
 
 TryHackMe flags are marked as captured in the writeups.
