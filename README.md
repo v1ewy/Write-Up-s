@@ -53,6 +53,7 @@ Finished in **40th place**.
 | --- | --- | --- |
 | AfterImage 1 | Forensics | [RU](./LigaCTF/AfterImage/1/README.ru.md) · [EN](./LigaCTF/AfterImage/1/README.en.md) |
 | AfterImage 2 | Forensics | [RU](./LigaCTF/AfterImage/2/README.ru.md) · [EN](./LigaCTF/AfterImage/2/README.en.md) |
+| Phantom Premiere | Forensics | [RU](./LigaCTF/PhantomPremiere/README.ru.md) · [EN](./LigaCTF/PhantomPremiere/README.en.md) |
 
 <br/>
 
